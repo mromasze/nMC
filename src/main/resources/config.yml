@@ -1,0 +1,46 @@
+settings:
+  allow_nether: false
+  allow_end: false
+  tpa_timeout: 60 # seconds
+  vote_percentage_required: 0.5 # 50% of players needed
+
+messages:
+  prefix: "<gray>[<gold>Auth<gray>] <reset>"
+  join_welcome: "<green>Welcome to the server! <yellow>Please log in or register."
+  login_prompt: "<yellow>Use <gold>/login <password><yellow> to play."
+  register_prompt: "<yellow>Use <gold>/register <password> <password><yellow> to sign up."
+  login_success: "<green>Successfully logged in!"
+  register_success: "<green>Successfully registered and logged in!"
+  already_logged_in: "<red>You are already logged in!"
+  wrong_password: "<red>Wrong password!"
+  not_registered: "<red>You are not registered! Use /register."
+  already_registered: "<red>You are already registered! Use /login."
+  password_mismatch: "<red>Passwords do not match!"
+  usage_login: "<red>Usage: /login <password>"
+  usage_register: "<red>Usage: /register <password> <confirmPassword>"
+  not_authenticated_action: "<red>You must be logged in to do that!"
+  
+  # World Messages
+  nether_disabled: "<red>The Nether is currently disabled."
+  end_disabled: "<red>The End is currently disabled."
+
+  # Voting Messages
+  night_start_message: "<yellow>Night is approaching! Type <gold>/sleep <yellow>to vote for day."
+  rain_start_message: "<blue>It started raining! Type <aqua>/clear <blue>to vote for clear weather."
+  vote_success: "<green>Vote passed! Changing time/weather."
+  vote_tally: "<yellow>Vote received! Current votes: <gold>%votes%<yellow>/<gold>%required%<yellow>."
+  already_voted: "<red>You have already voted!"
+  no_vote_active: "<red>No vote is currently active."
+  
+  # TPA Messages
+  tpa_usage: "<red>Usage: /tpa <player>"
+  tpa_player_not_found: "<red>Player not found."
+  tpa_sent: "<green>Teleport request sent to <yellow>%player%<green>."
+  tpa_received: "<yellow>%player% <green>wants to teleport to you. Type <gold>/tpaccept <green>or <gold>/tpdeny<green>."
+  tpa_no_request: "<red>You have no pending teleport requests."
+  tpa_accepted_sender: "<green>Your teleport request was accepted."
+  tpa_accepted_receiver: "<green>You accepted the teleport request."
+  tpa_denied_sender: "<red>Your teleport request was denied."
+  tpa_denied_receiver: "<green>You denied the teleport request."
+  tpa_self: "<red>You cannot request to teleport to yourself."
+  tpa_expired: "<red>Teleport request expired."

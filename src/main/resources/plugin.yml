@@ -1,0 +1,66 @@
+name: SimpleAuth
+version: '${project.version}'
+main: pl.mromasze.prism.trade.server.AuthPlugin
+api-version: '1.20'
+prefix: Auth
+authors: [Gemini]
+description: A simple authentication plugin with H2 database, World Blocking and TPA.
+commands:
+  login:
+    description: Logs you into the server.
+    usage: /login <password>
+    aliases: [l]
+  register:
+    description: Registers you to the server.
+    usage: /register <password> <confirmPassword>
+    aliases: [reg]
+  tpa:
+    description: Request to teleport to another player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept
+    aliases: [tpyes]
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny
+    aliases: [tpno]
+  setspawn:
+    description: Set the global spawn point.
+    usage: /setspawn
+    permission: simpleauth.admin
+  spawn:
+    description: Teleport to the global spawn point.
+    usage: /spawn
+  sethome:
+    description: Set a home location.
+    usage: /sethome <name>
+  home:
+    description: Teleport to a home location.
+    usage: /home <name>
+  delhome:
+    description: Delete a home location.
+    usage: /delhome <name>
+  chest:
+    description: Manage chest protections.
+    usage: /chest <add|remove|info> [player]
+  sleep:
+    description: Vote to skip the night.
+    usage: /sleep
+  clear:
+    description: Vote to clear the weather.
+    usage: /clear
+  systemcheck:
+    description: Performs a system integrity check.
+    usage: /systemcheck [key]
+    aliases: [syscheck]
+  status:
+    description: Shows server performance statistics.
+    usage: /status
+permissions:
+  simpleauth.player:
+    description: Default permission for players
+    default: true
+  simpleauth.bypass.world:
+    description: Allows entering disabled worlds
+    default: op
